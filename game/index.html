@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — Duel of the Four Suits</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div class="lantern l1"></div><div class="lantern l2"></div>
+  <div class="lantern l3"></div><div class="lantern l4"></div>
+
+  <header id="topbar">
+    <div class="brand">✦ LANTERNFALL <span>Duel of the Four Suits</span></div>
+    <div id="turn-banner">Your turn</div>
+    <div class="top-btns">
+      <button id="btn-help" title="How to play (H)">? Rules</button>
+      <button id="btn-mute" title="Mute (M)">♪ Sound</button>
+      <button id="btn-restart" title="Restart (R)">↻ New duel</button>
+    </div>
+  </header>
+
+  <section id="opp-zone" class="zone">
+    <div class="hero" id="opp-hero" title="Madame Vesper">
+      <div class="portrait vesper"><div class="face">☾</div></div>
+      <div class="hero-name">Madame Vesper</div>
+      <div class="hp" id="opp-hp">♥ 24</div>
+      <div class="mana" id="opp-mana"></div>
+      <div class="deck-count" id="opp-deck"></div>
+    </div>
+    <div class="hand opp-hand" id="opp-hand"></div>
+    <div class="side-note" id="opp-note">The lantern-keeper<br>plays for keeps.</div>
+  </section>
+
+  <section id="board">
+    <div class="board-row" id="opp-board"></div>
+    <div id="midline"><span id="log">The lanterns are lit. Play a card.</span></div>
+    <div class="board-row" id="my-board"></div>
+  </section>
+
+  <section id="my-zone" class="zone">
+    <div class="hero" id="my-hero" title="You">
+      <div class="portrait you"><div class="face">☀</div></div>
+      <div class="hero-name">You, the Challenger</div>
+      <div class="hp" id="my-hp">♥ 24</div>
+      <div class="mana" id="my-mana"></div>
+      <div class="deck-count" id="my-deck"></div>
+    </div>
+    <div class="hand my-hand" id="my-hand"></div>
+    <div class="controls">
+      <button id="btn-end">End Turn ⏎</button>
+      <div class="hint" id="hint">Click a glowing card to play it.<br>Click a ready creature, then a target.</div>
+    </div>
+  </section>
+
+  <div id="overlay" class="show">
+    <div id="overlay-card">
+      <div class="ov-suits"><span class="s-ember">♥</span><span class="s-tide">♠</span><span class="s-thorn">♣</span><span class="s-star">♦</span></div>
+      <h1 id="ov-title">LANTERNFALL</h1>
+      <p id="ov-sub">Duel of the Four Suits</p>
+      <p id="ov-text">Madame Vesper keeps the last lit table in the city.
+        Spend lantern-light to summon Ember, Tide, Thorn and Star creatures,
+        trade blows across the felt, and snuff her 24 hearts before she snuffs yours.</p>
+      <div id="ov-rules">
+        <div><b>◆ Light</b> grows by 1 each turn — cards cost light.</div>
+        <div><b>⚔ Attack</b> click a ready creature, then an enemy creature or Vesper herself.</div>
+        <div><b>✦ Suits</b> Ember burns, Tide draws, Thorn mends, Star shines — spells do it all at once.</div>
+      </div>
+      <button id="btn-start">Light the Lanterns — Duel!</button>
+      <p class="ov-keys">Mouse to play · 1–7 play a card · Space end turn · H rules · M mute · R restart</p>
+    </div>
+  </div>
+  <div id="floaters"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
